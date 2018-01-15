@@ -217,5 +217,5 @@ S, s Single user mode
 ```
 
 #### 部分摘自:
-[一步一步学 Linux](http://wiki.jikexueyuan.com/project/learn-linux-step-by-step/file-and-directory-management.html)
-[Linux命令大全](http://man.linuxde.net/)
+* [一步一步学 Linux](http://wiki.jikexueyuan.com/project/learn-linux-step-by-step/file-and-directory-management.html)
+* [Linux命令大全](http://man.linuxde.net/)
